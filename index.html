@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio — Salsa Amalia </title>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <a class="logo" href="#"></a>
+            <nav class="nav">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section id="hero" class="hero">
+            <div class="container">
+                <h1>Halo, saya Nama Anda</h1>
+                <p>Deskripsi singkat: web developer / designer / data scientist — ringkas dan menarik.</p>
+                <a class="btn" href="#projects">Lihat Proyek</a>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="about container">
+            <h2>Tentang Saya</h2>
+            <div class="about-grid">
+                <img src="assets/avatar.jpg" alt="Foto Nama Anda" class="avatar" />
+                <div>
+                    <p>Paragraf singkat tentang pengalaman, keahlian, dan minat.</p>
+                    <h3>Keahlian</h3>
+                    <ul class="skills">
+                        <li>HTML / CSS / JavaScript</li>
+                        <li>Framework (React / Vue / lainnya)</li>
+                        <li>Tools (Git, Node.js, dsb.)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="projects container">
+            <h2>Proyek</h2>
+            <div class="project-list">
+                <!-- Ulangi project-card untuk tiap proyek -->
+                <article class="project-card">
+                    <img src="assets/project1.png" alt="Project 1 screenshot" />
+                    <h3>Nama Proyek 1</h3>
+                    <p>Deskripsi singkat proyek, teknologi yang dipakai, dan hasilnya.</p>
+                    <p><a href="#" target="_blank" rel="noopener">Lihat detail / demo</a></p>
+                </article>
+
+                <article class="project-card">
+                    <img src="assets/project2.png" alt="Project 2 screenshot" />
+                    <h3>Nama Proyek 2</h3>
+                    <p>Deskripsi singkat proyek kedua.</p>
+                    <p><a href="#" target="_blank" rel="noopener">Lihat detail / demo</a></p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="contact container">
+            <h2>Kontak</h2>
+            <p>Ingin bekerja sama atau bertanya? Isi form atau hubungi melalui email / sosial.</p>
+            <form class="contact-form" action="#" method="post">
+                <label>
+                    Nama
+                    <input type="text" name="name" required />
+                </label>
+                <label>
+                    Email
+                    <input type="email" name="email" required />
+                </label>
+                <label>
+                    Pesan
+                    <textarea name="message" rows="5" required></textarea>
+                </label>
+                <button type="submit" class="btn">Kirim</button>
+            </form>
+
+            <div class="social">
+                <a href="#" target="_blank" rel="noopener">GitHub</a>
+                <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© <!-- tahun otomatis bisa ditambahkan via JS --> 2025 Nama Anda. Semua hak cipta.</p>
+        </div>
+    </footer>
+</body>
+</html>
